@@ -1,0 +1,23 @@
+version = "1.0"
+
+[metadata]
+repository = "colinhacks/zod"
+base_commit = "02f6fcf57ef68dc562f1a7dbf966361b6f9a1921"
+license = "MIT"
+category = "feature-development"
+variation_axis = "schema_primitive_or_format"
+harbor_version = "0.25.0"
+task_id = "task-01-slug-format"
+title = "Add z.string().slug() format validator with configurable separator"
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192

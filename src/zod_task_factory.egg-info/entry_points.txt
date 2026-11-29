@@ -1,0 +1,2 @@
+[console_scripts]
+zod-factory = zod_task_factory.cli:main

@@ -1,0 +1,5 @@
+[
+  "accepts valid lowercase hyphenated slugs",
+  "rejects leading, trailing, consecutive separators and uppercase by default",
+  "supports underscore separator and allowUppercase option"
+]

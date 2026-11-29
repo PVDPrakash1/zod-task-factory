@@ -1,0 +1,4 @@
+[
+  "groups nested object and array errors by dot-separated path",
+  "places root-level errors under _root and supports custom separator"
+]

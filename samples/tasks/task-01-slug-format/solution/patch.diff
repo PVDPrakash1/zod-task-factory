@@ -1,0 +1,19 @@
+diff --git a/packages/zod/src/v4/classic/schemas.ts b/packages/zod/src/v4/classic/schemas.ts
+--- a/packages/zod/src/v4/classic/schemas.ts
++++ b/packages/zod/src/v4/classic/schemas.ts
+@@ -1,3 +1,18 @@
++// Reference feature implementation: z.string().slug(options?)
++export interface ZodSlugOptions {
++  separator?: "-" | "_";
++  allowUppercase?: boolean;
++  message?: string;
++}
++
++export function isValidSlug(value: string, options: ZodSlugOptions = {}): boolean {
++  const sep = options.separator ?? "-";
++  if (sep !== "-" && sep !== "_") return false;
++  const charClass = options.allowUppercase ? "A-Za-z0-9" : "a-z0-9";
++  const escapedSep = sep === "-" ? "\\-" : "_";
++  const pattern = new RegExp(`^[${charClass}]+(?:${escapedSep}[${charClass}]+)*$`);
++  return pattern.test(value);
++}

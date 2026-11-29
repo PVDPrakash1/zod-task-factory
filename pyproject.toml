@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zod-task-factory"
+version = "0.1.0"
+description = "Automated Harbor 0.25.x Coding Task Factory for colinhacks/zod (Innodata AI Hackathon Track 1)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.scripts]
+zod-factory = "zod_task_factory.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

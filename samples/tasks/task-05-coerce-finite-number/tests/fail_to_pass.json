@@ -1,0 +1,4 @@
+[
+  "coerces valid numeric strings and booleans",
+  "rejects empty strings, null, undefined, NaN, and Infinity"
+]

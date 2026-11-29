@@ -1,0 +1,5 @@
+[
+  "passes when at least one specified key is provided",
+  "fails when all specified keys are missing or undefined",
+  "throws at construction time when key list is empty"
+]

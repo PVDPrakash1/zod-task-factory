@@ -1,0 +1,14 @@
+diff --git a/packages/zod/src/v4/classic/schemas.ts b/packages/zod/src/v4/classic/schemas.ts
+--- a/packages/zod/src/v4/classic/schemas.ts
++++ b/packages/zod/src/v4/classic/schemas.ts
+@@ -1,3 +1,14 @@
++// Reference feature implementation: ZodObject.requireAtLeastOne
++export function validateAtLeastOneKey(
++  obj: Record<string, unknown>,
++  keys: readonly string[]
++): boolean {
++  if (keys.length === 0) {
++    throw new Error("requireAtLeastOne requires at least one key");
++  }
++  return keys.some((k) => obj[k] !== undefined);
++}

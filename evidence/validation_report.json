@@ -1,0 +1,52 @@
+[
+  {
+    "task_id": "task-01-slug-format",
+    "structural_ok": true,
+    "structural_errors": [],
+    "nop_reward": null,
+    "oracle_reward": null,
+    "matrix_passed": false,
+    "mutation_caught": null,
+    "mutation_details": ""
+  },
+  {
+    "task_id": "task-02-object-require-at-least-one",
+    "structural_ok": true,
+    "structural_errors": [],
+    "nop_reward": null,
+    "oracle_reward": null,
+    "matrix_passed": false,
+    "mutation_caught": null,
+    "mutation_details": ""
+  },
+  {
+    "task_id": "task-03-schema-tap",
+    "structural_ok": true,
+    "structural_errors": [],
+    "nop_reward": null,
+    "oracle_reward": null,
+    "matrix_passed": false,
+    "mutation_caught": null,
+    "mutation_details": ""
+  },
+  {
+    "task_id": "task-04-error-flatten-paths",
+    "structural_ok": true,
+    "structural_errors": [],
+    "nop_reward": null,
+    "oracle_reward": null,
+    "matrix_passed": false,
+    "mutation_caught": null,
+    "mutation_details": ""
+  },
+  {
+    "task_id": "task-05-coerce-finite-number",
+    "structural_ok": true,
+    "structural_errors": [],
+    "nop_reward": null,
+    "oracle_reward": null,
+    "matrix_passed": false,
+    "mutation_caught": null,
+    "mutation_details": ""
+  }
+]
